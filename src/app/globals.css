@@ -1,33 +1,33 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 :root {
-  --background: #ffffff;
-  --foreground: #111827;
+  --background: #f4f9f7;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --muted: #475569;
+  --line: #dfeae6;
+  --brand: #0f766e;
+  --brand-soft: #ecfdf5;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0f172a;
-    --foreground: #f8fafc;
-  }
-}
-
-html,
-body {
-  min-height: 100%;
+html {
+  scroll-behavior: smooth;
 }
 
 body {
+  min-height: 100vh;
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--background);
+  background:
+    radial-gradient(circle at top, rgba(16, 185, 129, 0.08), transparent 30%),
+    linear-gradient(180deg, #f5fbf8 0%, #eef7f5 100%);
   color: var(--foreground);
 }
 
@@ -38,4 +38,12 @@ body {
 img {
   max-width: 100%;
   display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.18);
 }
